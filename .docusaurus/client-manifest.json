@@ -1,0 +1,239 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "62": [
+      "5",
+      "62"
+    ],
+    "693": [
+      "693"
+    ],
+    "17896441": [
+      "14",
+      "5",
+      "106"
+    ],
+    "main": [
+      "14",
+      "783",
+      "889"
+    ],
+    "common": [
+      "106",
+      "14",
+      "182",
+      "209",
+      "62",
+      "785",
+      "815",
+      "5"
+    ],
+    "runtime~main": [
+      "14",
+      "889",
+      "783"
+    ],
+    "1f391b9e": [
+      "14",
+      "5",
+      "182"
+    ],
+    "4c678320": [
+      "5",
+      "209"
+    ],
+    "5e95c892": [
+      "668"
+    ],
+    "7734e1c1": [
+      "643"
+    ],
+    "a7456010": [
+      "56"
+    ],
+    "a7bd4aaa": [
+      "575"
+    ],
+    "a94703ab": [
+      "14",
+      "5",
+      "785"
+    ],
+    "aba21aa0": [
+      "747"
+    ],
+    "c4f5d8e4": [
+      "823"
+    ],
+    "fb15048c": [
+      "5",
+      "815"
+    ],
+    "styles": [
+      "106",
+      "182",
+      "5",
+      "783",
+      "785",
+      "889",
+      "14"
+    ]
+  },
+  "assets": {
+    "5": {
+      "js": [
+        {
+          "file": "assets/js/common.7b8e1f17.js",
+          "hash": "8c99ccfbad395adf",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/common.7b8e1f17.js"
+        }
+      ]
+    },
+    "14": {
+      "css": [
+        {
+          "file": "assets/css/styles.0af4a604.css",
+          "hash": "f2909ef71cf1595a",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/css/styles.0af4a604.css"
+        }
+      ]
+    },
+    "56": {
+      "js": [
+        {
+          "file": "assets/js/a7456010.0cf6b0f5.js",
+          "hash": "4268ebda28fc83e1",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/a7456010.0cf6b0f5.js"
+        }
+      ]
+    },
+    "62": {
+      "js": [
+        {
+          "file": "assets/js/62.e53ff8b5.js",
+          "hash": "becb353723d99cb0",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/62.e53ff8b5.js"
+        }
+      ]
+    },
+    "106": {
+      "js": [
+        {
+          "file": "assets/js/17896441.f1b5452d.js",
+          "hash": "f705bc4f36307ce4",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/17896441.f1b5452d.js"
+        }
+      ]
+    },
+    "182": {
+      "js": [
+        {
+          "file": "assets/js/1f391b9e.6f50fd90.js",
+          "hash": "d234012a675be6d4",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/1f391b9e.6f50fd90.js"
+        }
+      ]
+    },
+    "209": {
+      "js": [
+        {
+          "file": "assets/js/4c678320.f49ba485.js",
+          "hash": "21422588eb33c1be",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/4c678320.f49ba485.js"
+        }
+      ]
+    },
+    "575": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.0a8728b0.js",
+          "hash": "cc3621b6b46fb355",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/a7bd4aaa.0a8728b0.js"
+        }
+      ]
+    },
+    "643": {
+      "js": [
+        {
+          "file": "assets/js/7734e1c1.b54d53c2.js",
+          "hash": "f80a0ad87866847c",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/7734e1c1.b54d53c2.js"
+        }
+      ]
+    },
+    "668": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.6773e075.js",
+          "hash": "50cc68da61bab984",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/5e95c892.6773e075.js"
+        }
+      ]
+    },
+    "693": {
+      "js": [
+        {
+          "file": "assets/js/693.326c78f6.js",
+          "hash": "086b9742607b3a49",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/693.326c78f6.js"
+        }
+      ]
+    },
+    "747": {
+      "js": [
+        {
+          "file": "assets/js/aba21aa0.5a829792.js",
+          "hash": "c2798253fe1d3a71",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/aba21aa0.5a829792.js"
+        }
+      ]
+    },
+    "783": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.1cd409b6.js",
+          "hash": "487fa164ac86f363",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/runtime~main.1cd409b6.js"
+        }
+      ]
+    },
+    "785": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.a84f7aab.js",
+          "hash": "c69e544d10c5ab5e",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/a94703ab.a84f7aab.js"
+        }
+      ]
+    },
+    "815": {
+      "js": [
+        {
+          "file": "assets/js/fb15048c.2e2ce163.js",
+          "hash": "69e48bcd09b4e70e",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/fb15048c.2e2ce163.js"
+        }
+      ]
+    },
+    "823": {
+      "js": [
+        {
+          "file": "assets/js/c4f5d8e4.a22ea0fc.js",
+          "hash": "9cc997df9f515260",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/c4f5d8e4.a22ea0fc.js"
+        }
+      ]
+    },
+    "889": {
+      "js": [
+        {
+          "file": "assets/js/main.91983333.js",
+          "hash": "e51c68df77d27f99",
+          "publicPath": "/PlazaDeAbastos-Docs/assets/js/main.91983333.js"
+        }
+      ]
+    }
+  }
+}

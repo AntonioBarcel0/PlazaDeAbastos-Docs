@@ -1,0 +1,33 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/PlazaDeAbastos-Docs/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/PlazaDeAbastos-Docs/docs",
+          "mainDocId": "despliegue",
+          "docs": [
+            {
+              "id": "despliegue",
+              "path": "/PlazaDeAbastos-Docs/docs/despliegue",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/PlazaDeAbastos-Docs/docs/despliegue",
+                "label": "Despliegue"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

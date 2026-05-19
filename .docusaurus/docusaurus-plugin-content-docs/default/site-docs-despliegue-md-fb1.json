@@ -1,0 +1,22 @@
+{
+  "id": "despliegue",
+  "title": "Documentación de Despliegue",
+  "description": "1. Arquitectura de la aplicación",
+  "source": "@site/docs/despliegue.md",
+  "sourceDirName": ".",
+  "slug": "/despliegue",
+  "permalink": "/PlazaDeAbastos-Docs/docs/despliegue",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/AntonioBarcel0/PlazaDeAbastos-Docs/tree/main/docs/despliegue.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "id": "despliegue",
+    "title": "Documentación de Despliegue",
+    "sidebar_label": "Despliegue",
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar"
+}

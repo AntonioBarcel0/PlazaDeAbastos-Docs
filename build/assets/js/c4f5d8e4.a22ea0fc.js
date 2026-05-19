@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocs=self.webpackChunkdocs||[]).push([["823"],{7176(s,e,c){c.r(e),c.d(e,{default:()=>d});var u=c(4848),a=c(6347);function d(){return(0,u.jsx)(a.rd,{to:"/PlazaDeAbastos-Docs/docs/despliegue"})}}}]);

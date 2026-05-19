@@ -1,0 +1,33 @@
+{
+  "/PlazaDeAbastos-Docs/markdown-page-b73": {
+    "__comp": "1f391b9e",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "content": "4c678320"
+  },
+  "/PlazaDeAbastos-Docs/docs-1db": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "aba21aa0"
+    }
+  },
+  "/PlazaDeAbastos-Docs/docs-7b7": {
+    "__comp": "a7bd4aaa",
+    "__props": "7734e1c1"
+  },
+  "/PlazaDeAbastos-Docs/docs-b77": {
+    "__comp": "a94703ab"
+  },
+  "/PlazaDeAbastos-Docs/docs/despliegue-f2e": {
+    "__comp": "17896441",
+    "content": "fb15048c"
+  },
+  "/PlazaDeAbastos-Docs/-c91": {
+    "__comp": "c4f5d8e4",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "config": "5e9f5e1a"
+  }
+}
